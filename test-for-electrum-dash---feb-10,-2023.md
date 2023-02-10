@@ -220,4 +220,7 @@
 				[x] -- electrum network not connected again
 					-- feb 10, 2023 - 11:09 am 
 
+these pictures are the errors in my forked repo from bertrand
+
 ```
+![pictures of errors](https://imgur.com/a/cdHPSVe)
