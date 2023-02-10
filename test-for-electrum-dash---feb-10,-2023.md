@@ -223,6 +223,6 @@
 these pictures are the errors in my forked repo from bertrand
 
 ```
-![https://imgur.com/J0uSyLP](pictures of errors 1)
+![pictures of errors 1](https://imgur.com/gallery/cdHPSVe)
 
 ![pictures of errors 2](https://imgur.com/SjFfKEg)
